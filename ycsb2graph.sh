@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 #==============================================================
 # DESCRIPTION: Generate graph for ycsb testing results
 #              
